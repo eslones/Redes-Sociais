@@ -39,3 +39,25 @@ iframe#tela{
     width: 269px;
     height: 471px;
 }
+
+#redes-sociais{
+    position: absolute;
+    top: 230px;
+    right: 15px;
+}
+
+#redes-sociais img{
+    height: 60px;
+    width: 60px;
+    border-radius: 50%;
+    box-shadow: 2px 2px 5px #0000008d;
+    box-sizing: border-box;
+    margin: 10px 0px;
+}
+
+#redes-sociais a img:hover{
+    border: 2px solid #ffffffa2;
+    transform: translate(-3px, -3px);
+    box-shadow: 5px 5px 10px #0000009f;
+    transition: transform 0.3s, border 1s;
+}
